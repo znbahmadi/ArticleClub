@@ -1,0 +1,129 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "زینب احمدی",
+      "email": "researcher@example.com",
+      "role": "researcher",
+      "active": true
+    },
+    {
+      "id": "u2",
+      "name": "مدیر سامانه",
+      "email": "admin@example.com",
+      "role": "admin",
+      "active": true
+    },
+    {
+      "id": "u3",
+      "name": "علی رضایی",
+      "email": "ali@example.com",
+      "role": "researcher",
+      "active": true
+    },
+    {
+      "id": "u4",
+      "name": "سارا محمدی",
+      "email": "sara@example.com",
+      "role": "researcher",
+      "active": false
+    }
+  ],
+  "categories": [
+    "هوش مصنوعی",
+    "پزشکی",
+    "مهندسی نرم‌افزار",
+    "علوم داده",
+    "روان‌شناسی"
+  ],
+  "articles": [
+    {
+      "id": "a1",
+      "title": "مروری بر یادگیری عمیق در تحلیل داده‌های پزشکی",
+      "authors": "رضایی، احمدی",
+      "year": 2024,
+      "doi": "10.1000/article.001",
+      "category": "هوش مصنوعی",
+      "url": "https://example.com/paper1",
+      "fileName": "medical-ai.pdf",
+      "ownerId": "u1",
+      "description": "این مقاله کاربرد روش‌های یادگیری عمیق در تحلیل داده‌های پزشکی را بررسی می‌کند.",
+      "summary": "مروری بر کاربرد شبکه‌های عصبی عمیق در تشخیص و تحلیل داده‌های پزشکی.",
+      "comments": [
+        {
+          "id": "c1",
+          "userId": "u3",
+          "text": "بخش روش‌شناسی مقاله بسیار مفید است.",
+          "date": "۱۴۰۳/۰۹/۱۰"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "title": "روش‌های نوین مهندسی نرم‌افزار",
+      "authors": "محمدی، کریمی",
+      "year": 2023,
+      "doi": "10.1000/article.002",
+      "category": "مهندسی نرم‌افزار",
+      "url": "https://example.com/paper2",
+      "fileName": "",
+      "ownerId": "u3",
+      "description": "بررسی رویکردهای جدید توسعه نرم‌افزار.",
+      "summary": "",
+      "comments": []
+    },
+    {
+      "id": "a3",
+      "title": "تحلیل داده‌های بزرگ در پژوهش‌های علمی",
+      "authors": "احمدی",
+      "year": 2022,
+      "doi": "10.1000/article.003",
+      "category": "علوم داده",
+      "url": "https://example.com/paper3",
+      "fileName": "",
+      "ownerId": "u1",
+      "description": "معرفی روش‌های تحلیل داده‌های حجیم.",
+      "summary": "مفاهیم پایه و روش‌های تحلیل داده‌های بزرگ.",
+      "comments": []
+    }
+  ],
+  "readingList": [
+    {
+      "userId": "u1",
+      "articleId": "a1",
+      "status": "در حال مطالعه"
+    },
+    {
+      "userId": "u1",
+      "articleId": "a2",
+      "status": "در صف مطالعه"
+    },
+    {
+      "userId": "u3",
+      "articleId": "a3",
+      "status": "تمام‌شده"
+    }
+  ],
+  "shares": [
+    {
+      "articleId": "a1",
+      "ownerId": "u1",
+      "recipientId": "u3"
+    }
+  ],
+  "notes": [
+    {
+      "userId": "u1",
+      "articleId": "a1",
+      "text": "نکته شخصی: بررسی روش ارزیابی مدل‌ها در بخش چهارم."
+    }
+  ],
+  "summaries": [
+    {
+      "userId": "u1",
+      "articleId": "a1",
+      "text": "مروری بر کاربرد شبکه‌های عصبی عمیق در تشخیص و تحلیل داده‌های پزشکی.",
+      "attachment": ""
+    }
+  ]
+}

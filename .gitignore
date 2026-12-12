@@ -1,0 +1,17 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Python cache (for optional local server tooling)
+__pycache__/
+*.py[cod]
+
+# Local environment files
+.env
+.env.*
